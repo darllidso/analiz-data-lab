@@ -23,24 +23,13 @@ Uma seção dedicada à metodologia, incluindo um **Simulador de ROI** completo 
 
 - **Calculadora de ROI Completa:** Com máscara de moeda BRL, cálculo de Payback Period e badges dinâmicos de performance.
 - **Interface Moderna & Responsiva:** Design limpo com suporte a **Dark Mode**.
-- **Efeito Typewriter:** Apresentação dinâmica na home.
-- **Documentação Técnica:** Layout inspirado em PDD (Process Design Document) para máxima clareza.
-
----
-
-## 💻 Tecnologias Utilizadas
-
-- **Frontend:** HTML5, CSS3 (Variáveis, Flexbox, Grid)
-- **Lógica:** JavaScript (ES6+)
-- **Design:** Google Fonts (Poppins), FontAwesome para ícones
-
 ---
 
 ## 🚀 Como visualizar o projeto
 
 O site está hospedado no GitHub Pages. Você pode acessá-lo através do link abaixo:
 
-👉 [**Visualizar Analiz · Data Lab**](https://SEU_USUARIO.github.io/analiz-data-lab/)
+👉 [**Visualizar Analiz · Data Lab**](https://darllidso.github.io/analiz-data-lab/)
 
 
 ---
