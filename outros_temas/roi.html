@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ROI na prática | Analiz · Data Lab</title>
+  <meta name="description" content="Estudo aplicado sobre ROI em dados: custos, benefícios e simulador para traduzir impacto técnico em valor de negócio.">
+
+  <!-- CSS global via head.js -->
+  <script src="../assets/js/head.js"></script>
+
+  <!-- CSS específico da página -->
+  <link rel="stylesheet" href="styles_roi.css">
+</head>
+
+<body>
+
+  <!-- Loader -->
+  <div id="page-loader" aria-hidden="true">
+    <div class="loader-spinner" role="status" aria-label="Carregando"></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="top-nav">
+    <div class="nav-container">
+      <a href="../index.html" class="nav-brand">Analiz <span>· Data Lab</span></a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="../dashboards/index.html">Dashboards</a>
+          <a href="../automacoes/index.html">Automações</a>
+          <a href="./index.html" aria-current="page">Estudos aplicados</a>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle">🌙 Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO -->
+  <main id="conteudo" class="roi-page dashboard-page">
+
+    <div class="roi-container">
+      <a href="./index.html" class="back-link">← Voltar para Estudos aplicados</a>
+      
+      <!-- HERO -->
+      <section class="dashboard-header" style="padding:0; text-align:center; margin-bottom:3rem;">
+        <span class="pill" style="display:inline-block; padding:0.4rem 1rem; background:rgba(236,0,0,0.1); color:#ec0000; border-radius:50px; font-size:0.8rem; font-weight:600; margin-bottom:1.5rem;">Decisão · Custos · Impacto</span>
+        <h1>ROI na prática</h1>
+        <p class="lead" style="font-size:1.1rem; color:var(--muted-text); max-width:800px; margin:1rem auto 0;">
+          ROI (Return on Investment) é o elo fundamental entre o mundo técnico e o mundo dos negócios. Traduzimos esforço, custos e benefícios em uma visão objetiva de impacto para apoiar priorização e tomada de decisão estratégica.
+        </p>
+      </section>
+
+      <!-- TABS -->
+      <div class="tabs-nav" role="tablist">
+        <button class="tab-btn active" data-tab="conceitos" role="tab" aria-selected="true">Conceitos</button>
+        <button class="tab-btn" data-tab="simulador" role="tab" aria-selected="false">Simulador</button>
+      </div>
+
+      <!-- CONCEITOS -->
+      <section id="conceitos" class="tab-content active" role="tabpanel">
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:2rem;">
+          <article class="simulator-card" style="padding:2rem;">
+            <h3 style="color:#ec0000; margin-bottom:1rem;">1. O que ROI resolve em dados?</h3>
+            <p style="font-size:0.95rem; opacity:0.8; line-height:1.6;">
+              Mede quanto valor um projeto entrega em relação ao seu custo total. Em vez de focar apenas em métricas técnicas (como acurácia ou tempo de processamento), traduzimos resultados para impacto financeiro direto e eficiência operacional mensurável.
+            </p>
+            <p style="font-size:0.95rem; opacity:0.8; line-height:1.6; margin-top:1rem;">
+              Isso permite que a liderança entenda o valor real de iniciativas de dados, facilitando a aprovação de orçamentos e a priorização de projetos com maior potencial de retorno.
+            </p>
+          </article>
+
+          <article class="simulator-card" style="padding:2rem;">
+            <h3 style="color:#ec0000; margin-bottom:1rem;">2. Fórmula essencial</h3>
+            <p style="font-weight:600; margin-bottom:1.5rem; font-size:1.2rem; text-align:center; background:var(--light-bg); padding:1rem; border-radius:8px;">
+              ROI = (Benefício Líquido ÷ Custo Total) × 100%
+            </p>
+            
+            <div class="accordion">
+              <div class="accordion-item">
+                <button class="accordion-header">O que é benefício líquido?</button>
+                <div class="accordion-body">
+                  <p>É o impacto financeiro positivo que permanece após considerar os custos operacionais recorrentes. Inclui:</p>
+                  <ul style="padding-left:1.2rem; margin-top:0.5rem; font-size:0.9rem;">
+                    <li>Receita adicional gerada;</li>
+                    <li>Custos evitados (prevenção de multas ou erros);</li>
+                    <li>Economia de tempo convertida em valor monetário.</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header">O que entra no custo total?</button>
+                <div class="accordion-body">
+                  <p>Engloba todo o investimento necessário para colocar e manter a solução no ar:</p>
+                  <ul style="padding-left:1.2rem; margin-top:0.5rem; font-size:0.9rem;">
+                    <li>Horas da equipe técnica e de produto;</li>
+                    <li>Infraestrutura de nuvem e servidores;</li>
+                    <li>Licenciamento de ferramentas;</li>
+                    <li>Custos de governança e documentação.</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header">Como calcular o payback period?</button>
+                <div class="accordion-body">
+                  <p>É o tempo necessário para que o projeto recupere seu investimento inicial:</p>
+                  <ul style="padding-left:1.2rem; margin-top:0.5rem; font-size:0.9rem;">
+                    <li>Payback = Custo Total ÷ Benefício Mensal;</li>
+                    <li>Quanto menor, melhor o retorno do investimento;</li>
+                    <li>Útil para comparar projetos com diferentes horizontes.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div style="margin-top:3rem; text-align:center; font-size:0.9rem; opacity:0.7;">
+          <p>Base do estudo: <a href="https://www.datacamp.com/pt/blog/data-science-roi" target="_blank" style="color:#ec0000; text-decoration:underline;">DataCamp - Data Science ROI</a></p>
+        </div>
+      </section>
+
+      <!-- SIMULADOR -->
+      <section id="simulador" class="tab-content" role="tabpanel">
+        <div class="simulator-card">
+          <h3 style="margin-bottom:1.5rem;">💡 Simule seu ROI</h3>
+          <p style="margin-bottom:2rem; font-size:0.95rem; opacity:0.8;">
+            Informe os custos estimados e o benefício líquido esperado para visualizar o retorno do seu projeto.
+            <br><small><i>Benefício líquido = (Receita + Economia) - Custos Operacionais</i></small>
+          </p>
+          
+          <!-- CUSTOS -->
+          <div style="margin-bottom:3rem;">
+            <h4 style="color:#ec0000; margin-bottom:1.5rem; font-size:1.1rem;">Custos do Projeto</h4>
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:1.5rem;">
+              <div class="input-group">
+                <label for="custo-dev">Custo com desenvolvimento (R$)</label>
+                <input id="custo-dev" type="text" inputmode="decimal" placeholder="Ex.: R$ 80.000,00" autocomplete="off">
+              </div>
+              <div class="input-group">
+                <label for="custo-infra">Infraestrutura / operação (R$)</label>
+                <input id="custo-infra" type="text" inputmode="decimal" placeholder="Ex.: R$ 20.000,00" autocomplete="off">
+              </div>
+              <div class="input-group">
+                <label for="custo-manutencao">Manutenção anual (R$)</label>
+                <input id="custo-manutencao" type="text" inputmode="decimal" placeholder="Ex.: R$ 15.000,00" autocomplete="off">
+              </div>
+              <div class="input-group">
+                <label for="custo-treinamento">Treinamento / documentação (R$)</label>
+                <input id="custo-treinamento" type="text" inputmode="decimal" placeholder="Ex.: R$ 5.000,00" autocomplete="off">
+              </div>
+            </div>
+          </div>
+
+          <!-- BENEFÍCIOS -->
+          <div style="margin-bottom:3rem;">
+            <h4 style="color:#ec0000; margin-bottom:1.5rem; font-size:1.1rem;">Benefícios Estimados</h4>
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:1.5rem;">
+              <div class="input-group">
+                <label for="receita-adicional">Receita adicional (R$)</label>
+                <input id="receita-adicional" type="text" inputmode="decimal" placeholder="Ex.: R$ 150.000,00" autocomplete="off">
+              </div>
+              <div class="input-group">
+                <label for="economia-custos">Economia de custos (R$)</label>
+                <input id="economia-custos" type="text" inputmode="decimal" placeholder="Ex.: R$ 120.000,00" autocomplete="off">
+              </div>
+              <div class="input-group">
+                <label for="economia-tempo">Economia de tempo (horas/mês)</label>
+                <input id="economia-tempo" type="number" placeholder="Ex.: 40">
+              </div>
+              <div class="input-group">
+                <label for="valor-hora">Valor da hora técnica (R$)</label>
+                <input id="valor-hora" type="text" inputmode="decimal" placeholder="Ex.: R$ 100,00" autocomplete="off">
+              </div>
+            </div>
+          </div>
+
+          <!-- PERÍODO -->
+          <div style="margin-bottom:3rem;">
+            <h4 style="color:#ec0000; margin-bottom:1.5rem; font-size:1.1rem;">Período de Análise</h4>
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:1.5rem;">
+              <div class="input-group">
+                <label for="periodo-meses">Período de análise (meses)</label>
+                <input id="periodo-meses" type="number" placeholder="Ex.: 12">
+              </div>
+              <div class="input-group">
+                <label for="taxa-desconto">Taxa de desconto anual (%)</label>
+                <input id="taxa-desconto" type="number" placeholder="Ex.: 10">
+              </div>
+            </div>
+          </div>
+
+          <!-- RESULTADOS -->
+          <div class="results-grid">
+            <div class="kpi-card">
+              <span class="kpi-label">Custo Total</span>
+              <span class="kpi-value" id="k-custos">R$ 0,00</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Benefício Total</span>
+              <span class="kpi-value" id="k-beneficio">R$ 0,00</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Benefício Líquido</span>
+              <span class="kpi-value" id="k-liquido">R$ 0,00</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">ROI Estimado</span>
+              <span class="kpi-value" id="k-roi">0%</span>
+              <span id="k-badge" class="roi-badge">Neutro</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Payback Period</span>
+              <span class="kpi-value" id="k-payback">-</span>
+              <span style="font-size:0.8rem; color:var(--muted-text);" id="k-payback-label"></span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Índice de Rentabilidade</span>
+              <span class="kpi-value" id="k-rentabilidade">0x</span>
+              <span style="font-size:0.8rem; color:var(--muted-text);">Benefício/Custo</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p class="footer-text">Dados bem estruturados sustentam decisões melhores. Analiz · Data Lab   Projetos desenvolvidos por Darlliane Oliveira.</p>
+      <div class="footer-icons">
+        <a href="https://www.linkedin.com/in/darlliane-oliveira/" target="_blank"><img src="../assets/img/icons/linkedin.svg" alt="LinkedIn"></a>
+        <a href="https://github.com/darllidso" target="_blank"><img src="../assets/img/icons/github.svg" alt="GitHub"></a>
+        <a href="https://drive.google.com/file/d/1v9AyhOX_EQFpCGU3636ZcON1fQlFMmdj/view?usp=sharing" target="_blank"><img src="../assets/img/icons/file-text.svg" alt="Currículo"></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/roi.js" defer></script>
+
+</body>
+</html>

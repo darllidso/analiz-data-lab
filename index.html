@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analiz · Data Lab | Home</title>
+    <script src="./assets/js/head.js"></script>
+</head>
+<body>
+    <div id="page-loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <nav class="top-nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">Analiz <span>· Data Lab</span></a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="./dashboards/index.html">Dashboards</a></li>
+                    <li><a href="./automacoes/index.html">Automações</a></li>
+                    <li><a href="./outros_temas/index.html">Estudos aplicados</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle">🌙 Dark Mode</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="dashboard-page">
+        <section class="hero-container">
+            <div class="hero-image-wrapper">
+                <!-- Placeholder for the character image from the screenshot -->
+                <img src="./assets/img/darlli_avatar.png" alt="Avatar Darlliane" class="hero-image">
+            </div>
+            <div class="hero-content">
+                <h1>Olá, eu sou a <span class="typewriter" data-names='["Darlliane", "Darlli"]'>Darlliane</span> 👋</h1>
+                <p class="subtitle">Analista de Dados com foco em eficiência operacional e suporte à decisão.</p>
+                <p class="description"><span class="highlight">Analiz é o laboratório onde organizo e apresento meus projetos em dados.</span></p>
+                <p class="description">Aqui concentro <strong>dashboards, automações e estudos aplicados</strong> desenvolvidos a partir da minha atuação como analista de dados, conectando <strong>dados, finanças e tecnologia</strong> para transformar complexidade em clareza e impacto real.</p>
+            </div>
+        </section>
+
+        <section class="dashboard-grid">
+            <div class="dashboard-card">
+                <div class="card-img"><img src="./assets/img/home_dashboards.png" alt="Dashboards" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="card-content">
+                    <span class="tag">Visualização</span>
+                    <h3>Dashboards Estratégicos</h3>
+                    <p>Painéis interativos que traduzem métricas complexas em insights acionáveis para liderança.</p>
+                    <a href="./dashboards/index.html" class="btn-dashboard">Ver Projetos</a>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="card-img"><img src="./assets/img/home_automacoes.png" alt="Automações" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="card-content">
+                    <span class="tag">Eficiência</span>
+                    <h3>Automações de Processos</h3>
+                    <p>Soluções inteligentes para eliminar tarefas repetitivas e garantir a integridade dos dados.</p>
+                    <a href="./automacoes/index.html" class="btn-dashboard">Ver Automações</a>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="card-img"><img src="./assets/img/home_estudos.png" alt="Estudos" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="card-content">
+                    <span class="tag">Metodologia</span>
+                    <h3>Estudos Aplicados</h3>
+                    <p>Análises aprofundadas sobre ROI, documentação técnica e governança de dados.</p>
+                    <a href="./outros_temas/index.html" class="btn-dashboard">Explorar Estudos</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <button id="btn-sobre-mim" class="btn-sobre-mim">Sobre mim</button>
+
+    <div id="sidebar-overlay" class="sidebar-overlay"></div>
+    <aside id="analiz-sidebar" aria-label="Sobre mim">
+        <button id="close-sidebar" class="close-sidebar">&times;</button>
+        <img class="profile-pic" src="./assets/img/darlli.jpeg" alt="Foto de Darlliane Oliveira" loading="lazy" />
+        <h3>Darlliane Oliveira</h3>
+        <p>
+            Sou Analista de Dados com cerca de 4 anos de experiência, atuando na análise
+            e estruturação de dados para apoiar a tomada de decisão.
+        </p>
+        <p>
+            Minha trajetória começou na área de <strong>finanças</strong>, o que me deu base sólida em regras
+            de negócio e leitura de indicadores. A partir disso, migrei para dados, trabalhando com
+            <strong>dashboards</strong>, <strong>automações</strong> e <strong>análises aplicadas</strong>.
+        </p>
+        <p>
+            Hoje conecto <strong>dados, processos</strong> e <strong>negócio</strong>, com foco em eficiência operacional,
+            clareza da informação e impacto real nas decisões.
+        </p>
+    </aside>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p class="footer-text">Dados bem estruturados sustentam decisões melhores. Analiz · Data Lab · Projetos desenvolvidos por Darlliane Oliveira.</p>
+            <div class="footer-icons">
+                <a href="https://www.linkedin.com/in/darlliane-oliveira/" target="_blank" title="LinkedIn">
+                    <img src="./assets/img/icons/linkedin.svg" alt="LinkedIn">
+                </a>
+                <a href="https://github.com/darllidso" target="_blank" title="GitHub">
+                    <img src="./assets/img/icons/github.svg" alt="GitHub">
+                </a>
+                <a href="https://drive.google.com/file/d/1v9AyhOX_EQFpCGU3636ZcON1fQlFMmdj/view?usp=sharing" target="_blank" title="Currículo">
+                    <img src="./assets/img/icons/file-text.svg" alt="Currículo">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>

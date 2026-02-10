@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Documentar para escalar | Analiz · Data Lab</title>
+  <meta name="description" content="Estudo aplicado sobre documentação: clareza de processos, rastreabilidade e ROI operacional.">
+
+  <!-- CSS global via head.js -->
+  <script src="../assets/js/head.js"></script>
+  <link rel="stylesheet" href="styles_documentacao.css">
+</head>
+
+<body>
+
+  <!-- Loader -->
+  <div id="page-loader" aria-hidden="true">
+    <div class="loader-spinner" role="status" aria-label="Carregando"></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="top-nav">
+    <div class="nav-container">
+      <a href="../index.html" class="nav-brand">Analiz <span>· Data Lab</span></a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="../dashboards/index.html">Dashboards</a>
+          <a href="../automacoes/index.html">Automações</a>
+          <a href="./index.html" aria-current="page">Estudos aplicados</a>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle">🌙 Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO -->
+  <main id="conteudo" class="study-page dashboard-page">
+
+    <div class="dashboard-header">
+      <a href="./index.html" class="back-link">← Voltar para Estudos aplicados</a>
+      
+      <!-- HERO -->
+      <section class="doc-hero">
+        <span class="pill">Processos · Governança · Documentação</span>
+        <h1>Documentar para escalar</h1>
+        <p class="lead">
+          Por que a documentação é tão importante quanto o código e como a IA pode acelerar clareza, rastreabilidade e valor operacional.
+        </p>
+
+        <!-- KPIs -->
+        <div class="impact-bar" aria-label="Resumo de impacto">
+          <div class="impact-item">
+            <span class="impact-value">↓ tempo</span>
+            <span class="impact-label">8h → 2h por manutenção</span>
+          </div>
+          <div class="impact-item">
+            <span class="impact-value">↑ clareza</span>
+            <span class="impact-label">conhecimento explícito</span>
+          </div>
+          <div class="impact-item">
+            <span class="impact-value">↑ governança</span>
+            <span class="impact-label">rastreabilidade total</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- HISTÓRIA DO PROJETO -->
+    <section class="doc-content">
+      <div class="context-grid">
+        <article class="context-card">
+          <h3>1. Por que documentar é estratégico</h3>
+          <p>
+            Documentação não é burocracia. É um ativo estratégico que transforma conhecimento tácito em explícito, 
+            reduz dependência de pessoas específicas e garante continuidade mesmo quando times mudam.
+          </p>
+        </article>
+
+        <article class="context-card">
+          <h3>2. Clareza para quem executa</h3>
+          <p>
+            Código bem documentado permite que qualquer pessoa entenda rapidamente o que está sendo feito, 
+            por que foi feito daquela forma e quais regras estão sendo aplicadas.
+          </p>
+        </article>
+
+        <article class="context-card">
+          <h3>3. Eficiência operacional</h3>
+          <p>
+            Manutenções, auditorias e melhorias deixam de exigir investigação manual extensa. 
+            O tempo passa a ser usado para evoluir soluções, não para decifrá-las.
+          </p>
+        </article>
+
+        <article class="context-card">
+          <h3>4. Governança e rastreabilidade</h3>
+          <p>
+            Regras explícitas, fluxos claros e outputs padronizados reduzem risco operacional 
+            e fortalecem a governança de dados da organização.
+          </p>
+        </article>
+      </div>
+
+      <!-- EXEMPLO DE ROI -->
+      <div class="roi-section">
+        <h2>💡 Exemplo de ROI da documentação</h2>
+        <p style="margin-bottom:1.5rem;">Imagine um cenário comum em times técnicos:</p>
+        
+        <div class="roi-comparison">
+          <div class="roi-scenario">
+            <h4>Sem documentação</h4>
+            <p class="scenario-value">8 horas</p>
+            <p class="scenario-label">por manutenção</p>
+          </div>
+          <div class="roi-arrow">→</div>
+          <div class="roi-scenario">
+            <h4>Com documentação</h4>
+            <p class="scenario-value">2 horas</p>
+            <p class="scenario-label">por manutenção</p>
+          </div>
+        </div>
+
+        <div class="roi-calculation">
+          <div class="calc-item">
+            <span class="calc-label">Economia por tarefa</span>
+            <span class="calc-value">R$ 600,00</span>
+            <span class="calc-detail">6h × R$ 100/h</span>
+          </div>
+          <div class="calc-item">
+            <span class="calc-label">10 manutenções/mês</span>
+            <span class="calc-value">R$ 6.000,00</span>
+            <span class="calc-detail">10 × R$ 600</span>
+          </div>
+          <div class="calc-item highlight">
+            <span class="calc-label">Em 12 meses</span>
+            <span class="calc-value">R$ 72.000,00</span>
+            <span class="calc-detail">12 × R$ 6.000</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- APLICAÇÃO PRÁTICA -->
+      <div class="application-section">
+        <h2>🔄 Aplicação Prática: Conciliação Financeira</h2>
+        
+        <div class="application-grid">
+          <article class="application-card">
+            <h3>🔁 Linguagem de Negócio</h3>
+            <p>
+              Este estudo exemplifica a documentação de um processo de conciliação financeira, 
+              onde dados de extrato bancário são comparados com registros internos de forma automatizada.
+            </p>
+          </article>
+          <article class="application-card">
+            <h3>🤖 Uso de IA no processo</h3>
+            <p>
+              A IA foi utilizada como apoio na estruturação inicial do código, geração de pseudocódigo, 
+              criação de fluxos visuais e documentação técnica.
+            </p>
+          </article>
+        </div>
+      </div>
+
+      <!-- AÇÕES FINAIS -->
+      <div class="doc-actions">
+        <a class="btn-dashboard" href="https://github.com/darllidso/conciliador_financeiro_py_exemplo" target="_blank">
+          🔗 Ver repositório no GitHub
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p class="footer-text">
+        Dados bem estruturados sustentam decisões melhores. Analiz · Data Lab · Projetos desenvolvidos por Darlliane Oliveira.
+      </p>
+      <div class="footer-icons">
+        <a href="https://www.linkedin.com/in/darlliane-oliveira/" target="_blank"><img src="../assets/img/icons/linkedin.svg" alt="LinkedIn"></a>
+        <a href="https://github.com/darllidso" target="_blank"><img src="../assets/img/icons/github.svg" alt="GitHub"></a>
+        <a href="https://drive.google.com/file/d/1v9AyhOX_EQFpCGU3636ZcON1fQlFMmdj/view?usp=sharing" target="_blank"><img src="../assets/img/icons/file-text.svg" alt="Currículo"></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,282 @@
+.doc-hero {
+    background: var(--light-bg);
+    padding: 2rem 2rem;
+    border-bottom: 1px solid var(--border-color);
+    text-align: center;
+}
+
+.pill {
+    display: inline-block;
+    padding: 0.4rem 1rem;
+    background: rgba(236, 0, 0, 0.1);
+    color: #ec0000;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+.doc-hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--text-color);
+}
+
+.lead {
+    font-size: 1.2rem;
+    color: var(--muted-text);
+    max-width: 800px;
+    margin: 0 auto 3rem;
+}
+
+.impact-bar {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    max-width: 900px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.impact-item {
+    text-align: center;
+}
+
+.impact-value {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #ec0000;
+}
+
+.impact-label {
+    font-size: 0.9rem;
+    color: var(--muted-text);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.doc-content {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+.context-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.context-card {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+}
+
+.context-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #ec0000;
+}
+
+.context-card p {
+    color: var(--muted-text);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* ROI Section */
+.roi-section {
+    background: var(--light-bg);
+    padding: 3rem;
+    border-radius: 16px;
+    margin-bottom: 4rem;
+}
+
+.roi-section h2 {
+    color: #ec0000;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.roi-comparison {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin: 2.5rem 0;
+    flex-wrap: wrap;
+}
+
+.roi-scenario {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    text-align: center;
+    flex: 1;
+    min-width: 150px;
+}
+
+.roi-scenario h4 {
+    font-size: 0.9rem;
+    color: var(--muted-text);
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.scenario-value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ec0000;
+    margin-bottom: 0.5rem;
+}
+
+.scenario-label {
+    font-size: 0.85rem;
+    color: var(--muted-text);
+}
+
+.roi-arrow {
+    font-size: 2rem;
+    color: #ec0000;
+    font-weight: 700;
+}
+
+.roi-calculation {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.calc-item {
+    background: var(--card-bg);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    text-align: center;
+}
+
+.calc-item.highlight {
+    background: #ec0000;
+    border-color: #ec0000;
+}
+
+.calc-item.highlight .calc-label,
+.calc-item.highlight .calc-value,
+.calc-item.highlight .calc-detail {
+    color: #ffffff;
+}
+
+.calc-label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--muted-text);
+    text-transform: uppercase;
+    margin-bottom: 0.8rem;
+}
+
+.calc-value {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #ec0000;
+    margin-bottom: 0.5rem;
+}
+
+.calc-detail {
+    font-size: 0.8rem;
+    color: var(--muted-text);
+}
+
+/* Application Section */
+.application-section {
+    margin-bottom: 4rem;
+}
+
+.application-section h2 {
+    color: #ec0000;
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+}
+
+.application-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.application-card {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.application-card h3 {
+    color: #ec0000;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.application-card p {
+    color: var(--muted-text);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Actions */
+.doc-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 4rem;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #ec0000;
+    color: #ec0000;
+}
+
+.btn-outline:hover {
+    background: #ec0000;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .context-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .application-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .impact-bar {
+        gap: 1.5rem;
+    }
+    
+    .roi-comparison {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .roi-arrow {
+        transform: rotate(90deg);
+    }
+    
+    .roi-calculation {
+        grid-template-columns: 1fr;
+    }
+    
+    .doc-hero h1 {
+        font-size: 2rem;
+    }
+}

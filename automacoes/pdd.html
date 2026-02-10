@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automação da PDD Fiscal | Analiz · Data Lab</title>
+  <meta name="description" content="Case de automação de PDD Fiscal com foco em governança, rastreabilidade e redução de risco operacional.">
+
+  <!-- CSS global via head.js -->
+  <script src="../assets/js/head.js"></script>
+
+  <!-- CSS específico da página -->
+  <link rel="stylesheet" href="styles_pdd.css">
+</head>
+
+<body>
+
+  <!-- Loader -->
+  <div id="page-loader" aria-hidden="true">
+    <div class="loader-spinner" role="status" aria-label="Carregando"></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="top-nav">
+    <div class="nav-container">
+      <a href="../index.html" class="nav-brand">Analiz <span>· Data Lab</span></a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="../dashboards/index.html">Dashboards</a>
+          <a href="../automacoes/index.html" aria-current="page">Automações</a>
+          <a href="../outros_temas/index.html">Estudos aplicados</a>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle">🌙 Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO -->
+  <main id="conteudo" class="pdd-page dashboard-page">
+
+    <div class="dashboard-header">
+      <a href="../automacoes/index.html" class="back-link">← Voltar para Automações</a>
+      
+      <!-- HERO -->
+      <section class="pdd-hero">
+        <span class="pill">Finance Transformation · Dados · Governança</span>
+        <h1>Automação da PDD Fiscal</h1>
+        <p class="lead">
+          Transformei um processo crítico do fechamento contábil/fiscal,
+          originalmente baseado em planilhas e validações manuais,
+          em um pipeline automatizado em Python com regras padronizadas,
+          rastreabilidade e geração de indicadores para conciliação.
+        </p>
+
+        <!-- KPIs -->
+        <div class="impact-bar" aria-label="Resumo de impacto">
+          <div class="impact-item">
+            <span class="impact-value">↓ tempo</span>
+            <span class="impact-label">2h30 → < 1 min</span>
+          </div>
+          <div class="impact-item">
+            <span class="impact-value">↑ confiabilidade</span>
+            <span class="impact-label">regras padronizadas</span>
+          </div>
+          <div class="impact-item">
+            <span class="impact-value">↑ governança</span>
+            <span class="impact-label">backup + output final</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- HISTÓRIA DO PROJETO -->
+    <section class="pdd-content">
+      <div class="context-grid">
+        <article class="context-card">
+          <h3>1. O problema no fechamento mensal</h3>
+          <p>
+            O cálculo da PDD Fiscal fazia parte do fechamento mensal e exigia a comparação
+            entre bases do mês anterior e do mês atual, consolidação de CCBs
+            e aplicação de regras fiscais específicas.
+          </p>
+        </article>
+
+        <article class="context-card">
+          <h3>2. Onde o processo começava a falhar</h3>
+          <p>
+            A execução dependia fortemente de planilhas, fórmulas manuais
+            e validações visuais. Pequenas variações no formato das bases geravam retrabalho.
+          </p>
+        </article>
+
+        <article class="context-card">
+          <h3>3. O risco operacional envolvido</h3>
+          <p>
+            Qualquer erro de classificação representava risco operacional e fragilizava a governança.
+            Ajustes manuais exigiam investigação e reprocessamento.
+          </p>
+        </article>
+
+        <article class="context-card">
+          <h3>4. A solução implementada</h3>
+          <p>
+            Pipeline em Python que automatiza a leitura das bases, padroniza os dados, compara períodos,
+            classifica status e aplica regras fiscais de forma consistente.
+          </p>
+          <ul style="margin-top: 1rem; padding-left: 1.2rem; font-size: 0.9rem; opacity: 0.8;">
+            <li>Padronização e limpeza das bases;</li>
+            <li>Comparação automática entre períodos;</li>
+            <li>Classificação de status e regras fiscais;</li>
+            <li>Geração de KPIs e exportação formatada.</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- AÇÕES FINAIS -->
+      <div class="pdd-actions">
+        <a class="btn-dashboard btn-outline" href="../assets/ppt/Projeto_PDD_Fiscal.pdf" target="_blank">
+          Ver projeto (PDF)
+        </a>
+        <a class="btn-dashboard btn-outline" href="https://github.com/darllidso/finance_transformation_project" target="_blank">
+          Ver código (GitHub)
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p class="footer-text">
+        Dados bem estruturados sustentam decisões melhores. Analiz · Data Lab · Projetos desenvolvidos por Darlliane Oliveira.
+      </p>
+      <div class="footer-icons">
+        <a href="https://www.linkedin.com/in/darlliane-oliveira/" target="_blank"><img src="../assets/img/icons/linkedin.svg" alt="LinkedIn"></a>
+        <a href="https://github.com/darllidso" target="_blank"><img src="../assets/img/icons/github.svg" alt="GitHub"></a>
+        <a href="https://drive.google.com/file/d/1v9AyhOX_EQFpCGU3636ZcON1fQlFMmdj/view?usp=sharing" target="_blank"><img src="../assets/img/icons/file-text.svg" alt="Currículo"></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+
+</body>
+</html>
